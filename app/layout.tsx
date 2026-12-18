@@ -2,10 +2,9 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
-  ? process.env.NEXT_PUBLIC_SITE_URL
-  : process.env.VERCEL_URL
-    ? `https://${process.env.VERCEL_URL}`
-    : 'http://localhost:3000'
+  || 'https://happynewyearbabeee.vercel.app'
+
+const shareImageUrl = 'https://happynewyearbabeee.vercel.app/images/back.jpg'
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -17,7 +16,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: '/images/back.jpg',
+        url: shareImageUrl,
         alt: 'New Year Gift',
       },
     ],
@@ -26,7 +25,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'A Special New Year Gift For You 🎆',
     description: 'A heartfelt New Year message just for you.',
-    images: ['/images/back.jpg'],
+    images: [shareImageUrl],
   },
 }
 
